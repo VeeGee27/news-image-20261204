@@ -2,7 +2,9 @@
 """Copy the pre-rendered entry image to the output directory.
 
 The entry image is drawn ahead of time and stored in this repository as
-entry.png. This program only copies it to $MAKEFUN_OUTPUT_DIR/entry.png.
+entry.png (v3: 37 sourced stories for Friday 4 December 2026 — 13 fully
+illustrated cards plus 24 briefs). This program only copies it to
+$MAKEFUN_OUTPUT_DIR/entry.png.
 It uses the standard library only, reads nothing but entry.png next to
 this file, and writes the same bytes on every run.
 """
